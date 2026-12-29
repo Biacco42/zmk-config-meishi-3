@@ -1,0 +1,19 @@
+manifest:
+  remotes:
+    - name: zmkfirmware
+      url-base: https://github.com/zmkfirmware
+    - name: biacco42
+      url-base: https://github.com/Biacco42
+  projects:
+    # The commit that zmk-component-modulo v1.0.0 was checked with. Do not use
+    # "main": a change in ZMK could break the build at any time.
+    - name: zmk
+      remote: zmkfirmware
+      revision: 08a86e6690e06399334f8f52eca558ff12a09fbd
+      import: app/west.yml
+    # Keep this version the same as in .github/workflows/build.yml.
+    - name: zmk-component-modulo
+      remote: biacco42
+      revision: v1.0.0
+  self:
+    path: config

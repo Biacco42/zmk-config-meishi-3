@@ -1,0 +1,37 @@
+/*
+ * meishi 3 のキーマップ
+ *
+ * キーコードの一覧: https://zmk.dev/docs/keymaps/list-of-keycodes
+ * macOS でコピー・ペーストに使う場合は、LC（Ctrl）を LG（Command）に変えます。
+ */
+
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/bt.h>
+#include <dt-bindings/zmk/keys.h>
+#include <dt-bindings/zmk/outputs.h>
+
+#define BASE 0
+#define FN   1
+
+/ {
+	keymap {
+		compatible = "zmk,keymap";
+
+		/*
+		 * | 元に戻す | 切り取り | コピー | 貼り付け（長押しで Fn） |
+		 */
+		base_layer {
+			display-name = "Base";
+			bindings = <&kp LC(Z)  &kp LC(X)  &kp LC(C)  &lt FN LC(V)>;
+		};
+
+		/*
+		 * 右端のキーを押したまま、ほかのキーを押す。
+		 * | 次の接続先 | USB と Bluetooth の切り替え | ペアリングを消す | （Fn） |
+		 */
+		fn_layer {
+			display-name = "Fn";
+			bindings = <&bt BT_NXT  &out OUT_TOG  &bt BT_CLR  &trans>;
+		};
+	};
+};

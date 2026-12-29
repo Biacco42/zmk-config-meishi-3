@@ -1,0 +1,4 @@
+name: zmk-config-meishi-3
+build:
+  settings:
+    board_root: .

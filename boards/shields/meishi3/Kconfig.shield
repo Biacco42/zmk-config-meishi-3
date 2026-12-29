@@ -1,0 +1,2 @@
+config SHIELD_MEISHI3
+	def_bool $(shields_list_contains,meishi3)

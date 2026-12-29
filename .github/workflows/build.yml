@@ -1,0 +1,8 @@
+name: Build ZMK firmware
+on: [push, pull_request, workflow_dispatch]
+
+jobs:
+  build:
+    # Not ZMK's own workflow: this one also puts the Bluetooth controller for
+    # the nRF5340's second core into the UF2.
+    uses: Biacco42/zmk-component-modulo/.github/workflows/build-user-config.yml@v1.0.0

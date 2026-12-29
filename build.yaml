@@ -1,0 +1,4 @@
+include:
+  - board: modulo_dev_board/nrf5340/cpuapp/zmk
+    shield: meishi3
+    artifact-name: meishi3

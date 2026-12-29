@@ -1,0 +1,8 @@
+file_format: "1"
+id: meishi3
+name: meishi 3
+type: shield
+url: https://github.com/Biacco42/modulo-meishi-3
+requires: [modulo]
+features:
+  - keys
