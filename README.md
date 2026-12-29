@@ -53,7 +53,7 @@ LED の表示の意味は、[modulo dev board 利用ガイド](https://biacco42.
 | `config/west.yml` | ZMK と [zmk-component-modulo](https://github.com/Biacco42/zmk-component-modulo) のバージョン |
 | `boards/shields/meishi3/` | キーの配線と、電池の電圧 |
 
-`zmk-component-modulo` のバージョンを上げるときは、`config/west.yml` と `.github/workflows/build.yml` の両方を変えます。
+`zmk-component-modulo` のバージョンを上げるときは、`config/west.yml` と `.github/workflows/build.yml` の両方を変えます。ZMK の `revision` も、そのバージョンの README の例に合わせます。
 
 ## ライセンス
 

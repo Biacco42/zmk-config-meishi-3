@@ -5,7 +5,7 @@ manifest:
     - name: biacco42
       url-base: https://github.com/Biacco42
   projects:
-    # The commit that zmk-component-modulo v1.0.0 was checked with. Do not use
+    # The commit that zmk-component-modulo v1.0.1 was checked with. Do not use
     # "main": a change in ZMK could break the build at any time.
     - name: zmk
       remote: zmkfirmware
@@ -14,6 +14,6 @@ manifest:
     # Keep this version the same as in .github/workflows/build.yml.
     - name: zmk-component-modulo
       remote: biacco42
-      revision: v1.0.0
+      revision: v1.0.1
   self:
     path: config
