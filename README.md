@@ -2,6 +2,9 @@
 
 4 キーのワイヤレスマクロパッド「[meishi 3](https://github.com/Biacco42/modulo-meishi-3)」を [ZMK](https://zmk.dev/) で動かすための設定です。GitHub 上でファームウェアをビルドできるので、パソコンに開発環境を入れなくても使えます。
 
+- [組み立てガイド](https://github.com/Biacco42/modulo-meishi-3/blob/main/docs/assembly.md)
+- [販売ページ（BOOTH）](https://biacco42.booth.pm/items/9564043)
+
 ## 最初のキーマップ
 
 | | SW1 | SW2 | SW3 | SW4 |
